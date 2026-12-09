@@ -4,7 +4,6 @@
 Tickets Addressed in Release 30.0.13
 ####################################
 
-- :jira:`DM-9029`: replace sconsUtils ".cfg" with pkg\_config [daf\_butler, display\_matplotlib, resources]
 - :jira:`DM-30371`: Datastore.put twice can delete the file [daf\_butler]
 - :jira:`DM-55204`: Raise error if template PSF is discontinuous [images]
 - :jira:`DM-55873`: Add cheatsheet for mapping ExposureF to lsst.images methods [images]
