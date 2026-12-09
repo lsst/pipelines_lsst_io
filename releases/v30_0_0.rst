@@ -3,7 +3,7 @@
 .. _release-v30-0-0:
 
 ############################
-Release 30.0.10 (2026-07-24)
+Release 30.0.13 (2026-12-09)
 ############################
 
 .. toctree::
@@ -14,14 +14,14 @@ Release 30.0.10 (2026-07-24)
 +--------------------------------------------+------------+
 | Source                                     | Identifier |
 +============================================+============+
-| Git tag                                    | 30.0.10    |
+| Git tag                                    | 30.0.13    |
 +--------------------------------------------+------------+
-| :doc:`EUPS distrib </install/lsstinstall>` | v30\_0\_10 |
+| :doc:`EUPS distrib </install/lsstinstall>` | v30\_0\_13 |
 +--------------------------------------------+------------+
-| rubin-env version                          | 12.3.0     |
+| rubin-env version                          | 12.5.0     |
 +--------------------------------------------+------------+
 
-This release is based on the ``w_2025_49`` weekly build with 301 tickets backported.
+This release is based on the ``w_2025_49`` weekly build with 411 tickets backported.
 
 The notes below highlight significant technical changes to the Science Pipelines codebase in this
 release.
