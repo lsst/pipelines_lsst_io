@@ -87,7 +87,13 @@ Python modules
 
 .. module-toctree::
 
-Additional C++ API reference documentation is currently available at the `doxygen.lsst.codes <http://doxygen.lsst.codes/stack/doxygen/x_mainDoxyDoc/namespaces.html>`__ site.
+C++ API reference
+=================
+
+.. toctree::
+   :maxdepth: 1
+
+   cpp-api/index
 
 .. _part-packages:
 
@@ -191,7 +197,7 @@ More info
 - Join us on the `LSST Community forum, community.lsst.org <http://community.lsst.org>`_.
 - Fork our code on GitHub at https://github.com/lsst.
 - Report issues in `Jira <https://ls.st/jira>`_.
-- Some API documentation, particularly for C++, is currently published separately on a `Doxygen site <http://doxygen.lsst.codes/stack/doxygen/x_mainDoxyDoc/>`_.
+- C++ API documentation is published in the :doc:`C++ API reference <cpp-api/index>`.
 - Our `Developer Guide <https://developer.lsst.io>`_ describes the procedures and standards followed by the DM team.
 - Learn more about Rubin Observatory Data Management by visiting http://lsst.org/about/dm.
 - Contribute to our documentation. This guide is on GitHub at `lsst/pipelines_lsst_io <https://github.com/lsst/pipelines_lsst_io>`_.

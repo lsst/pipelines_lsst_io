@@ -423,9 +423,9 @@ The following updates/fixes to Footprint handling have been made:
    arrays isn't large enough to store some of our extremely large
    HeavyFootprints. This persistence issue has been fixed the by
    switching to 64-bit heap descriptors, which is now supported by FITS.
--  ``Footprint::transform`` is now properly copying peaks over to the new
+-  :cpp:func:`Footprint::transform <lsst::afw::detection::Footprint::transform>` is now properly copying peaks over to the new
    footprint.
--  ``Footprint::clipTo`` is now properly removing those peaks lying outside
+-  :cpp:func:`Footprint::clipTo <lsst::afw::detection::Footprint::clipTo>` is now properly removing those peaks lying outside
    the desired region.
 -  Several parts of the pipeline assume peaks are sorted from most
    positive to most negative. We now ensure the cross-band merge code
