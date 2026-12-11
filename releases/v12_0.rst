@@ -878,8 +878,8 @@ That was not only unnecessary, but also made them more complicated to use, parti
 Update (some) example code to run with recent stack versions
 ------------------------------------------------------------
 
-Changes in :cpp:any:`afw::table <lsst::afw::table>` had broken :file:`examples/calibrateTask.py` in ``pipe_tasks``.
-It has now been updated to comply with the latest :cpp:any:`afw::table <lsst::afw::table>` API.
+Changes in :ref:`afw::table <cpp-api-lsst-afw-table>` had broken :file:`examples/calibrateTask.py` in ``pipe_tasks``.
+It has now been updated to comply with the latest :ref:`afw::table <cpp-api-lsst-afw-table>` API.
 :jirab:`DM-4125`
 
 .. _release-v12-0-log-task-failures:
