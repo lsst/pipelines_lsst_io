@@ -1,6 +1,12 @@
 .. _release-v30-0-0-tickets:
 
 ####################################
+Tickets Addressed in Release 30.0.14
+####################################
+
+- :jira:`DM-57473`: DP2 visit\_images have the wrong background marked as subtracted [images]
+
+####################################
 Tickets Addressed in Release 30.0.13
 ####################################
 
