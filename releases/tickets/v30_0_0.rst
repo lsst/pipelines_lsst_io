@@ -9,6 +9,7 @@ Tickets Addressed in Release 30.0.13
 - :jira:`DM-55873`: Add cheatsheet for mapping ExposureF to lsst.images methods [images]
 - :jira:`DM-56109`: Small bugs found whilst writing DMTN-352 [daf\_butler]
 - :jira:`DM-56153`: Add VisitImage.apply\_background [images]
+- :jira:`DM-56242`: Pin sqlalchemy <2.1 [felis]
 - :jira:`DM-56612`: Update schemas, docs and notebooks with info on gauss2d\_fit Sersic size bug [sdm\_schemas]
 - :jira:`DM-56622`: measureObjectUnforced doesn't work on deep\_coadd with missing cell columns/rows [images]
 - :jira:`DM-56821`: Upgrade tadpl/lsst.images.PiffWrapper serialization to include bandpass [images]
@@ -25,6 +26,7 @@ Tickets Addressed in Release 30.0.13
 - :jira:`DM-57347`: Backport changes for sdm\_schemas v30.0.13 [sdm\_schemas]
 - :jira:`DM-57390`: Make release notes for sdm\_schemas v30.0.13 [sdm\_schemas]
 - :jira:`DM-57392`: Butler.get of \_config downloads entire provenance file [daf\_butler, pipe\_base]
+- :jira:`DM-57444`: Add sqlalchemy pin to pyproject.toml in Felis [felis]
 
 ####################################
 Tickets Addressed in Release 30.0.12

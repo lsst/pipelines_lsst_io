@@ -3,7 +3,7 @@
 .. _release-v30-0-0:
 
 ############################
-Release 30.0.13 (2026-12-09)
+Release 30.0.13 (2026-12-14)
 ############################
 
 .. toctree::
@@ -21,7 +21,7 @@ Release 30.0.13 (2026-12-09)
 | rubin-env version                          | 12.5.0     |
 +--------------------------------------------+------------+
 
-This release is based on the ``w_2025_49`` weekly build with 410 tickets backported.
+This release is based on the ``w_2025_49`` weekly build with 412 tickets backported.
 
 The notes below highlight significant technical changes to the Science Pipelines codebase in this
 release.
