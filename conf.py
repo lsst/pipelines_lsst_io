@@ -22,20 +22,20 @@ html_css_files.append('navbar.css')
 # Patch EUPS tag substitutions
 rst_epilog = """
 
-.. |eups-tag| replace:: v30_0_14
-.. |eups-tag-mono| replace:: ``v30_0_14``
-.. |eups-tag-bold| replace:: **v30_0_14**
+.. |eups-tag| replace:: v30_0_15
+.. |eups-tag-mono| replace:: ``v30_0_15``
+.. |eups-tag-bold| replace:: **v30_0_15**
 """
 
 # Patch EUPS and Git tag context for Jinja templating
 jinja_contexts = {
     "default": {
-        "release_eups_tag": "v30_0_14",
-        "release_git_ref": "30.0.14",
-        "version": "v30_0_14",
-        "release": "v30_0_14",
-        "scipipe_conda_ref": "30.0.14",
-        "pipelines_demo_ref": "30.0.14",
+        "release_eups_tag": "v30_0_15",
+        "release_git_ref": "30.0.15",
+        "version": "v30_0_15",
+        "release": "v30_0_15",
+        "scipipe_conda_ref": "30.0.15",
+        "pipelines_demo_ref": "30.0.15",
     }
 }
 
