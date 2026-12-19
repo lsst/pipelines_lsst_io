@@ -248,7 +248,7 @@ Method names that contain ``Filter``, such as ``getFilter``, have been replaced 
 Removal of validate\_drp
 ------------------------
 
-The algorithms implemented in :ref:`lsst.validate.drp` were ported as-is to run in :ref:`lsst.faro`.
+The algorithms implemented in ``lsst.validate.drp`` were ported as-is to run in :ref:`lsst.faro`.
 All future development of scientific performance metrics will be carried out in faro.
 The ``validate_drp`` EUPS package will be removed after this release.
 

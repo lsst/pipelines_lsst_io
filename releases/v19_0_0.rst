@@ -239,7 +239,7 @@ Removal of the pytest EUPS package
 
 The `pytest <https://pytest.org/>`_ unit testing framework is no longer installed by EUPS as part of the Science Pipelines software distribution.
 It is still required, and must be provided through the environment.
-The standard Science Pipelines Conda environment (as installed by e.g. :ref:`newinstall.sh <newinstall-run>` with the default options) provides a suitable version of pytest.
+The standard Science Pipelines Conda environment (as installed by e.g. ``newinstall.sh`` with the default options) provides a suitable version of pytest.
 
 .. _release-v19-0-0-adn:
 

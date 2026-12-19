@@ -35,8 +35,8 @@ Rescale Template Variances during Difference Imaging
 
 Detection thresholds for difference imaging will be incorrect if the variances of the input images are incorrect.
 Pixel covariances introduced to template images during the coaddition and warping process are one source of frequent variance inaccuracy.
-A ``doScaleTemplateVariance`` configuration option has been added to :lsst-task:`lsst.pipe.tasks.imageDifference.ImageDifferenceTask`.
-If enabled, :lsst-task:`lsst.pipe.tasks.scaleVariance.ScaleVarianceTask` is invoked by :lsst-task:`lsst.ip.diffim.imageDifference.ImageDifferenceTask` to empirically rescale the template variance before PSF matching and subtraction.
+A ``doScaleTemplateVariance`` configuration option has been added to ``lsst.pipe.tasks.imageDifference.ImageDifferenceTask``.
+If enabled, `lsst.meas.algorithms.ScaleVarianceTask` is invoked by ``lsst.ip.diffim.imageDifference.ImageDifferenceTask`` to empirically rescale the template variance before PSF matching and subtraction.
 :jirab:`DM-20558`
 
 Data Release Data Products

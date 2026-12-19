@@ -32,3 +32,4 @@ Data processing guides
    :maxdepth: 1
 
    Processing DESC DC2 data with the Alert Production pipeline <dc2-guide>
+   Generating DCR coadds with LSST ComCam <dcr-guide>

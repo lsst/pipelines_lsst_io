@@ -205,7 +205,7 @@ Jointcal now defaults to using Gaia and PanSTARRS1 reference catalogs
 ---------------------------------------------------------------------
 
 By default, Jointcal will attempt to use reference catalogs from Gaia (``gaia_dr2_20200414``) and PanSTARRS1 (``ps1_pv3_3pi_20170110``) for astrometry and photometry respectively.
-If these catalogs are not available, you must specify alternatives by setting ``astrometryRefObjLoader.ref_dataset_name`` and/or ``photometryRefObjLoader.ref_dataset_name`` within :lsst-config:`lsst.jointcal.JointcalConfig`.
+If these catalogs are not available, you must specify alternatives by setting ``astrometryRefObjLoader.ref_dataset_name`` and/or ``photometryRefObjLoader.ref_dataset_name`` within `lsst.jointcal.JointcalConfig`.
 :jirab:`DM-17597`
 
 .. _release-v20-0-0-remove-obs_lsstSim:

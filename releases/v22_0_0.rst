@@ -107,7 +107,7 @@ The `dustmaps_cachedata <https://github.com/lsst/dustmaps_cachedata>`_ package h
 Faro package for scientific performance metrics
 -----------------------------------------------
 A package for measuring scientific performance metrics, :ref:`faro <lsst.faro.base>`, was added.
-It implements the Gen3 versions of the tasks in :ref:`validate_drp <lsst.validate.drp>`. See :ref:`release-v22-0-0-deprecate-validate-drp`.
+It implements the Gen3 versions of the tasks in ``validate_drp``. See :ref:`release-v22-0-0-deprecate-validate-drp`.
 This package was used to generate the Characterization Report for this release.
 :jirab:`RFC-753, DM-28351`
 
@@ -201,9 +201,9 @@ The `lsst.afw.Filter` class has been replaced with :ref:`filterLabel <release-v2
 
 Removal of validate_drp
 -----------------------
-The algorithms implemented in :ref:`validate_drp <lsst.validate.drp>` were ported as-is to run in :ref:`faro <lsst.faro.base>`.
+The algorithms implemented in ``validate_drp`` were ported as-is to run in :ref:`faro <lsst.faro.base>`.
 All future development of scientific performance metrics will be carried out in faro.
-:ref:`validate_drp <lsst.validate.drp>` will be removed after this release.
+``validate_drp`` will be removed after this release.
 
 
 .. _release-v22-0-0-deprecate-doApplyUberCal-in-forcedPhotCcd.py:
