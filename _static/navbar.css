@@ -1,6 +1,8 @@
 .navbar-nav .nav-link[href*="lsst"],
 .navbar-nav .nav-link[href*="verify"],
+.navbar-nav .nav-link[href*="astshim"],
 .navbar-nav .dropdown-item[href*="lsst"],
-.navbar-nav .dropdown-item[href*="verify"] {
+.navbar-nav .dropdown-item[href*="verify"],
+.navbar-nav .dropdown-item[href*="astshim"] {
     display: none !important;
 }
